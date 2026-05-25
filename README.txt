@@ -1,5 +1,5 @@
 Kargo Takip Uygulamasi
-Semina Misra Eren - 2025075012
+Semina Misra Eren - 202507125012
 Web Tasarim ve Kodlama
 
 Kurulum:
